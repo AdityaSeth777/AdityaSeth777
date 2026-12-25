@@ -39,7 +39,7 @@ jobs:
         continue-on-error: true
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=highcontrast&card_width=320
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=highcontrast&disable_animations=true
           path: github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -49,7 +49,7 @@ jobs:
         continue-on-error: true
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&langs_count=15&theme=highcontrast&locale=en&layout=compact
+          options: username=${{ github.repository_owner }}&langs_count=15&theme=highcontrast&locale=en&layout=compact&disable_animations=true
           path: top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
