@@ -111,7 +111,7 @@ Name = "Aditya Seth", "আদিত্য শেঠ", "आदित्य से
 
 **Community roles:**
 - **Gold MLSA** (Top 5%): 2,800+ students mentored since Oct 2022; co-founded Microsoft Aurora Kolkata; Technical Lead, MLSA Nexus Chapter
-- **[GDG On-Campus TMSL](https://gdg.community.dev/gdg-on-campus-techno-main-salt-lake-kolkata-india/)**: Lead Organizer / DevOps Lead, 750+ members, since Nov 2022
+- **[GDG On-Campus TMSL](https://gdg.community.dev/gdg-on-campus-techno-main-salt-lake-kolkata-india/)**: Lead Organizer / DevOps Lead, 1,950+ members, 750+ students mentored, Nov 2022 to Jun 2025
 - **Postman Community Kolkata**: Co-organizer, since Jan 2025
 - **[GDG Cloud Kolkata](https://gdg.community.dev/gdg-cloud-kolkata/)**: Volunteer, since May 2023
 - **ML Kolkata** (formerly TensorFlow User Group Kolkata): Member, since Aug 2023
@@ -138,6 +138,41 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/AdityaSeth777/Tessera"><img width="100%" src="images/projects/tessera.jpg" alt="Tessera" /></a>
+<br/><a href="https://github.com/AdityaSeth777/Tessera"><b>Tessera</b></a>
+<br/><sub>Photo and video collages on your Mac that keep the iPhone's Display P3 color and HDR. Runs locally with no uploads, as a <a href="https://github.com/AdityaSeth777/Tessera/releases/latest">Mac app</a> or via <a href="https://github.com/AdityaSeth777/homebrew-tap">Homebrew</a>.</sub>
+<br/><br/><a href="https://github.com/AdityaSeth777/Tessera"><img src="https://img.shields.io/github/stars/AdityaSeth777/Tessera?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
+<a href="https://github.com/AdityaSeth777/Tessera/releases/latest"><img src="https://img.shields.io/github/v/release/AdityaSeth777/Tessera?style=flat&color=2E7D32&labelColor=1c1c1c" alt="latest release" /></a>
+<br/><img src="https://skillicons.dev/icons?i=python,flask" height="28" />
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AdityaSeth777/AquaEcho"><img width="100%" src="images/projects/aquaecho.jpg" alt="AquaEcho" /></a>
+<br/><a href="https://github.com/AdityaSeth777/AquaEcho"><b>AquaEcho</b></a>
+<br/><sub>Wrist vibration cues that help blind and low-vision swimmers hold a straight line and count lengths. Web, iOS, watchOS, Android and Wear OS. In development, not yet pool-tested.</sub>
+<br/><br/><a href="https://github.com/AdityaSeth777/AquaEcho"><img src="https://img.shields.io/github/stars/AdityaSeth777/AquaEcho?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
+<img src="https://img.shields.io/badge/status-alpha-informational?style=flat&color=B45309&labelColor=1c1c1c" alt="status: alpha" />
+<a href="https://aqua-echo.vercel.app"><img src="https://img.shields.io/badge/website-live-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="website" /></a>
+<br/><img src="https://skillicons.dev/icons?i=nextjs,react,swift,kotlin,workers" height="28" />
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/AdityaSeth777/nlp-sheldon"><img width="100%" src="images/projects/nlp-sheldon.jpg" alt="nlp-sheldon" /></a>
+<br/><a href="https://github.com/AdityaSeth777/nlp-sheldon"><b>nlp-sheldon</b></a>
+<br/><sub>Solves Sheldon's Man-Bat riddle two ways: a symbolic reasoner that proves both answers, and a fine-tuned T5 that had never seen it. <a href="https://adityaseth.in/blog/nlp-sheldon">Read the post</a>.</sub>
+<br/><br/><a href="https://github.com/AdityaSeth777/nlp-sheldon"><img src="https://img.shields.io/github/stars/AdityaSeth777/nlp-sheldon?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
+<img src="https://img.shields.io/badge/T5_unseen_combinations-99.6%25-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="T5 accuracy on unseen combinations" />
+<br/><img src="https://skillicons.dev/icons?i=python,pytorch" height="28" />
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><img width="100%" src="images/projects/audio-spectracli.jpg" alt="Audio-SpectraCLI" /></a>
+<br/><a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><b>Audio-SpectraCLI</b></a>
+<br/><sub>Real-time FFT audio spectrum analyzer: a desktop app, a VS Code extension and a web visualizer. Published on <a href="https://pypi.org/project/Audio-SpectraCLI/">PyPI</a> and as a <a href="https://marketplace.visualstudio.com/items?itemName=AdityaSeth777.audio-spectracli-extension">VS Code extension</a>.</sub>
+<br/><br/><a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><img src="https://img.shields.io/github/stars/AdityaSeth777/Audio-SpectraCLI?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
+<a href="https://pypi.org/project/Audio-SpectraCLI/"><img src="https://img.shields.io/pypi/v/Audio-SpectraCLI?style=flat&color=3775A9&labelColor=1c1c1c" alt="pypi" /></a>
+<br/><img src="https://skillicons.dev/icons?i=python" height="28" />
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/AdityaSeth777/ShieldK8s"><img width="100%" src="images/projects/shieldk8s.png" alt="ShieldK8s" /></a>
 <br/><a href="https://github.com/AdityaSeth777/ShieldK8s"><b>ShieldK8s</b></a>
 <br/><sub>Kubernetes-native security framework: runtime threat monitoring, RBAC enforcement, anomaly detection and CVE scanning, with eBPF syscall tracing for zero-overhead visibility.</sub>
@@ -153,13 +188,17 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 <a href="https://github.com/AdityaSeth777/WorkX"><img src="https://img.shields.io/github/forks/AdityaSeth777/WorkX?style=flat&color=7E57C2&labelColor=1c1c1c" alt="forks" /></a>
 <br/><img src="https://skillicons.dev/icons?i=django,react,elasticsearch,firebase,postgresql,aws" height="28" />
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><img width="100%" src="images/projects/audio-spectracli.jpg" alt="Audio-SpectraCLI" /></a>
-<br/><a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><b>Audio-SpectraCLI</b></a>
-<br/><sub>Real-time audio spectrum analyzer: FFT visualisation of streaming microphone capture. Published on <a href="https://pypi.org/project/Audio-SpectraCLI/">PyPI</a> and as a <a href="https://marketplace.visualstudio.com/items?itemName=AdityaSeth777.audio-spectracli-extension">VS Code extension</a>.</sub>
-<br/><br/><a href="https://github.com/AdityaSeth777/Audio-SpectraCLI"><img src="https://img.shields.io/github/stars/AdityaSeth777/Audio-SpectraCLI?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
-<a href="https://pypi.org/project/Audio-SpectraCLI/"><img src="https://img.shields.io/pypi/v/Audio-SpectraCLI?style=flat&color=3775A9&labelColor=1c1c1c" alt="pypi" /></a>
-<br/><img src="https://skillicons.dev/icons?i=python" height="28" />
+<a href="https://github.com/AdityaSeth777/SA-Ex"><img width="100%" src="images/projects/sa-ex.jpg" alt="Software Architecture Foundations" /></a>
+</td>
+<td colspan="2" valign="top">
+<a href="https://github.com/AdityaSeth777/SA-Ex"><b>Software Architecture Foundations (SA-Ex)</b></a>
+<br/><sub>Learn system design by tracing real architectures: 13 case studies from a URL shortener to Netflix-scale streaming, 3 systems shown evolving as they grow, 8 live classroom challenges and a diagram playground.</sub>
+<br/><br/><a href="https://github.com/AdityaSeth777/SA-Ex"><img src="https://img.shields.io/github/stars/AdityaSeth777/SA-Ex?style=flat&color=FFC107&labelColor=1c1c1c" alt="stars" /></a>
+<a href="https://sof-1y-adi.netlify.app"><img src="https://img.shields.io/badge/website-live-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="website" /></a>
+<br/><img src="https://skillicons.dev/icons?i=nextjs,typescript,tailwind" height="28" />
 </td>
 </tr>
 </table>
@@ -311,7 +350,6 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 ![](https://img.shields.io/badge/Arch_Linux-2023.03.01-informational?style=flat&logo=ArchLinux&logoColor=white&color=0F94D2)
 ![](https://img.shields.io/badge/Kali_Linux-2022.1-informational?style=flat&logo=KaliLinux&logoColor=white&color=517E98)
 ![](https://img.shields.io/badge/Manjaro-22.0.5-informational?style=flat&logo=Manjaro&logoColor=white&color=35BFA4)
-![](https://img.shields.io/badge/Gentoo-OS-informational?style=flat&logo=Gnome&logoColor=white&color=0F94D2)
 ![](https://img.shields.io/badge/Ubuntu_Unity-22.04.1-informational?style=flat&logo=Unity&logoColor=white&color=9005D5)
 
 ### LeetCode Stats :
@@ -339,7 +377,7 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 <div align="center">
    <a href="https://github.com/AdityaSeth777">
  
-   <img src="https://github-readme-stats.vercel.app/api?username=AdityaSeth777&show_icons=true&rank_icon=github&theme=highcontrast&card_width=320" width=49% height=100%/>
+   <img src="./github-stats.svg" alt="GitHub stats" width=49% height=100%/>
    </a>
    <a href="https://github.com/AdityaSeth777">
    <img src="https://github-readme-streak-stats.herokuapp.com?user=AdityaSeth777&theme=highcontrast&date_format=M%20j%5B%2C%20Y%5D" alt="AdityaSeth777" width=49% height=100%/>
@@ -348,7 +386,7 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 </div>
  
 <div align=center> 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=AdityaSeth777&langs_count=15&show_icons=true&theme=highcontrast&locale=en&layout=compact" alt="AdityaSeth777" /></p>
+<p><img align="center" src="./top-langs.svg" alt="Most used languages" /></p>
 </div>
 
 <div align=center>
@@ -375,4 +413,4 @@ Beyond the camera, I spend my off-hours digging into **cryptography** puzzles an
 
 !-->
 
-[![trophy](https://github-profile-trophy-adityaseth.vercel.app/?username=AdityaSeth777&theme=juicyfresh)](https://github.com/AdityaSeth777/github-profile-trophy)
+[![trophy](https://github-profile-trophy-adityaseth.vercel.app/?username=AdityaSeth777&theme=juicyfresh)](https://github.com/AdityaSeth777)
