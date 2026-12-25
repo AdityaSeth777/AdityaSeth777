@@ -32,10 +32,46 @@ jobs:
           STATS_USER: ${{ github.repository_owner }}
         run: python3 -I .github/scripts/stats.py
 
+      # The public github-readme-stats instance these cards used is paused, so
+      # they are rendered here. On failure the last good card is kept.
+      - name: Generate github-stats.svg
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        continue-on-error: true
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&theme=highcontrast&card_width=320
+          path: github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top-langs.svg
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&langs_count=15&theme=highcontrast&locale=en&layout=compact
+          path: top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Commit if changed
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add stats.svg
-          git diff --staged --quiet || git commit -m "Update stats.svg [skip ci]"
-          git push
+          for f in stats.svg github-stats.svg top-langs.svg; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git diff --staged --quiet && echo "nothing to commit" && exit 0
+          git commit -m "Update stats cards [skip ci]"
+
+      - name: Push
+        # Other scheduled workflows commit to this same branch, so rebase and
+        # retry instead of failing the run.
+        run: |
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            echo "push rejected, rebasing (attempt $i)"
+            git pull --rebase --autostash || exit 1
+            sleep $((i * 3))
+          done
+          echo "push still failing after 5 attempts" && exit 1
