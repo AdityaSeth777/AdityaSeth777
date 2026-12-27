@@ -289,7 +289,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 28.62%
+        JavaScript 28.63%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
